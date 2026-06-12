@@ -1,0 +1,40 @@
+# Environments
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.pytest_cache/
+
+# AI Models & Audio Output
+backend/tts_models/
+backend/outputs/
+backend/tmp/
+backend/*.wav
+
+# Node
+node_modules/
+dist/
+build/
+.npm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large Executables / ZIPs
+*.exe
+*.zip
+
+# Exclude local ffmpeg dirs if not needed in repo
+ffmpeg-8.1.1/
+ffmpeg-bin/

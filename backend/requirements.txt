@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydub
+librosa
+soundfile
+numpy
+supabase
+python-dotenv
+httpx
+sse-starlette
+coqui-tts
